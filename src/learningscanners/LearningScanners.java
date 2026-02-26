@@ -33,7 +33,8 @@ public class LearningScanners {
         System.out.println("Please enter your age.");
         age = scAge.nextInt();
         
-        System.out.println("Thank you!");
+        System.out.println("\nThank you!");
+        System.out.println("\n----------------------------\n");
         System.out.println("Your details are as follows: \n"  + "First Name: " + firstName + "\nLast Name: " + lastName + "\nAge: " + age);
         
         
